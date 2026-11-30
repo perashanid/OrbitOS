@@ -9,6 +9,8 @@ import Calculator from '../apps/Calculator';
 import AppStoreApp from '../apps/AppStoreApp';
 import WeatherApp from '../apps/WeatherApp';
 import MusicPlayerApp from '../apps/MusicPlayerApp';
+import TextEditorApp from '../apps/TextEditorApp';
+import TerminalApp from '../apps/TerminalApp';
 
 /**
  * A central registry for all available applications.
@@ -27,6 +29,8 @@ class AppRegistry {
       AppStoreApp,
       WeatherApp,
       MusicPlayerApp,
+      TextEditorApp,
+      TerminalApp,
     ];
   }
 
